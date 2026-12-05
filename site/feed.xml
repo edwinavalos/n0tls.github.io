@@ -8,6 +8,13 @@
         <atom:link href="https://n0tls.com/feed.xml" rel="self" type="application/rss+xml"/>
         
     <item>
+        <title>Things I've learned while designing Agent Factories</title>
+        <link>https://n0tls.com/2026-12-05-agent-factories.html</link>
+        <guid>https://n0tls.com/2026-12-05-agent-factories.html</guid>
+        <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+        <description>Lessons from building Agent Factories: make verification easy, lower risk first, write things down, and add deterministic checks.</description>
+    </item>
+    <item>
         <title>Rapid feedback systems for LLMs</title>
         <link>https://n0tls.com/2026-11-24-rapid-feedback-llms.html</link>
         <guid>https://n0tls.com/2026-11-24-rapid-feedback-llms.html</guid>
@@ -69,13 +76,6 @@
         <guid>https://n0tls.com/2026-05-24-things-i-can-do-now.html</guid>
         <pubDate>Sun, 24 May 2026 00:00:00 +0000</pubDate>
         <description>The things that have become easier</description>
-    </item>
-    <item>
-        <title>reader is open for early signups</title>
-        <link>https://n0tls.com/2026-04-12-reader-early-signups.html</link>
-        <guid>https://n0tls.com/2026-04-12-reader-early-signups.html</guid>
-        <pubDate>Sun, 12 Apr 2026 00:00:00 +0000</pubDate>
-        <description>I built a thing that turns articles into podcast episodes. You can try it now.</description>
     </item>
     </channel>
 </rss>
