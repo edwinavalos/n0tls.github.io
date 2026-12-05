@@ -6,7 +6,7 @@ tags:
   - llms
   - software development
   - testing
-excerpt: Lessons from building Agent Factories: make verification easy, lower risk first, write things down, and add deterministic checks.
+excerpt: "Lessons from building Agent Factories: make verification easy, lower risk first, write things down, and add deterministic checks."
 ---
 
 I've been spending time on different iterations of Agent Factories over the last year. Gastown got the wheels turning on what that could look like, and I've tried a few versions of my own ideas. Here are some things I think have been important to learn and remember while designing them.
