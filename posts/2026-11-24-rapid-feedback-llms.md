@@ -1,10 +1,13 @@
 ---
 title: Rapid feedback systems for LLMs
 date: 2026-11-24
-tag:
+tags:
+  - llms
+  - agents
   - testing
   - feedback
   - automation
+  - verification
   - end-to-end
 excerpt: How do we automatically tell them they are wrong?
 ---
