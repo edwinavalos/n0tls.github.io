@@ -10,6 +10,7 @@ import subprocess
 import xml.sax.saxutils as saxutils
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import quote
 import markdown
 from jinja2 import Environment, FileSystemLoader
 import yaml
@@ -162,6 +163,8 @@ def main():
     # Sort posts by first commit time (newest first)
     posts.sort(key=lambda p: p['created_at'], reverse=True)
 
+    sitemap_paths = {"/", "/projects.html", "/transcripts.html"}
+
     # Generate individual post pages
     post_template = env.get_template('post.html')
     for post in posts:
@@ -180,6 +183,7 @@ def main():
         with open(output_file, 'w', encoding='utf-8') as f:
             f.write(html)
 
+        sitemap_paths.add(post["url"])
         print(f"✓ Generated: {output_file}")
 
     # Generate standalone Markdown pages without adding them to the post index or RSS
@@ -192,6 +196,7 @@ def main():
         )
         output_file = OUTPUT_DIR / f"{page['filename']}.html"
         output_file.write_text(html, encoding='utf-8')
+        sitemap_paths.add(page["url"])
         print(f"✓ Generated: {output_file}")
 
     # Generate index page
@@ -226,6 +231,7 @@ def main():
         with open(output_file, 'w', encoding='utf-8') as f:
             f.write(html)
 
+        sitemap_paths.add(f"/tag/{tag}.html")
         print(f"✓ Generated: tag/{tag}.html")
 
     # Generate RSS feed
@@ -261,6 +267,20 @@ def main():
     with open(OUTPUT_DIR / "projects.html", "w", encoding="utf-8") as f:
         f.write(projects_html)
     print("✓ Generated: projects.html")
+
+    # List only pages generated from current sources, not stale build artifacts.
+    if Path("transcripts").exists():
+        sitemap_paths.update(f"/{path.as_posix()}" for path in Path("transcripts").rglob("*.html"))
+    entries = "\n".join(
+        f"  <url><loc>{saxutils.escape('https://n0tls.com' + quote(path, safe='/'))}</loc></url>"
+        for path in sorted(sitemap_paths)
+    )
+    sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+               f'{entries}\n</urlset>\n')
+    (OUTPUT_DIR / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+    shutil.copy("robots.txt", OUTPUT_DIR / "robots.txt")
+    print("✓ Generated sitemap.xml and copied robots.txt")
 
     print(f"\n✓ Build complete! Generated {len(posts)} posts, {len(tags_dict)} tag pages, and RSS feed.")
 

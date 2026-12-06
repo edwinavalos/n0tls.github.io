@@ -24,6 +24,7 @@ Personal blog at [n0tls.com](https://n0tls.com). Plain static site — no framew
 ├── build.py                   # Static site generator
 ├── autopublish.py             # File watcher: auto-commits and pushes new posts
 ├── requirements.txt           # Pinned Python dependencies
+├── robots.txt                 # Crawler policy and sitemap location
 ├── CNAME                      # n0tls.com
 └── site/                      # Generated output (committed, served via gh-pages)
 ```
@@ -92,8 +93,8 @@ Drop a finished `.md` file into `posts/` and it commits with the message `Add po
 
 1. Parses YAML front matter and converts Markdown to HTML via `python-markdown`
 2. Renders each post through `templates/post.html` (Jinja2, autoescape enabled)
-3. Generates `site/index.html`, tag pages under `site/tag/`, and `site/feed.xml`
-4. Copies `css/`, `images/`, `transcripts/`, and `CNAME` into `site/`
+3. Generates `site/index.html`, standalone and tag pages, `site/feed.xml`, and `site/sitemap.xml`
+4. Copies `css/`, `images/`, `transcripts/`, `robots.txt`, and `CNAME` into `site/`
 
 Post ordering uses the first git commit timestamp for each file, so posts appear in the order they were first committed rather than by filename date.
 
