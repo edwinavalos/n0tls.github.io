@@ -182,6 +182,18 @@ def main():
 
         print(f"✓ Generated: {output_file}")
 
+    # Generate standalone Markdown pages without adding them to the post index or RSS
+    for page_file in sorted(Path("pages").glob("*.md")):
+        page = parse_post(page_file)
+        html = post_template.render(
+            title=page['title'], excerpt=page['excerpt'], content=page['content'],
+            static_page=True, use_mermaid='class="mermaid"' in page['content'],
+            year=datetime.now().year,
+        )
+        output_file = OUTPUT_DIR / f"{page['filename']}.html"
+        output_file.write_text(html, encoding='utf-8')
+        print(f"✓ Generated: {output_file}")
+
     # Generate index page
     index_template = env.get_template('index.html')
     html = index_template.render(

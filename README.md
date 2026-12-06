@@ -9,6 +9,7 @@ Personal blog at [n0tls.com](https://n0tls.com). Plain static site — no framew
 ├── .github/
 │   └── workflows/
 │       └── build.yml          # CI: builds site and pushes to gh-pages
+├── pages/                     # Standalone pages (Markdown)
 ├── posts/                     # Source blog posts (Markdown)
 │   └── YYYY-MM-DD-title.md
 ├── templates/                 # Jinja2 HTML templates
@@ -45,6 +46,25 @@ Your content here in Markdown...
 ```
 
 Push to `main` and CI will build and deploy automatically.
+
+## Standalone Pages
+
+Pages in `pages/` use the same Markdown and front matter as posts. The build
+renders them at `/<filename>.html`, without adding them to the post index or RSS.
+
+## Previewing a Draft
+
+Write a draft in `drafts/` using the same Markdown and front matter as a post.
+Render it with the regular post template without publishing it:
+
+```bash
+python3 preview_draft.py drafts/consulting.md
+python3 -m http.server 8765 --bind 127.0.0.1
+```
+
+Open `http://127.0.0.1:8765/drafts/consulting-preview.html`. Run the preview
+command again after editing the Markdown. Generated draft previews are ignored
+by Git and are not included in the published site.
 
 ## Local Development
 
