@@ -5,7 +5,7 @@ tags:
   - consulting
   - agents
   - automation
-excerpt: Practical help putting AI to work in your business, from a first useful workflow to a fleet of agents working together.
+excerpt: Help with AI enablement, agent fleet automation, and making vibe-coded applications easier to maintain and trust.
 ---
 
 Practical help putting AI to work in your business, from a first useful workflow to a fleet of agents working together, and the MCP servers in between. I have a passion for learning about different business verticals and how AI can be leveraged to automate as much computer use as possible.
@@ -21,6 +21,12 @@ Find opportunities in the work your team already does. We can explore tools, try
 ### Agent fleet automation
 
 Design and build workflows where agents can take on tasks, coordinate, and report back. That includes the checks, visibility, and human review needed to understand what's happening and manage risk. Depending on the scale of solutions needed, my extensive experience in building large-scale deployment platforms can help you adopt standards that will enable your long-term confident use of Agents at scale.
+
+### Clean up and stabilize vibe-coded applications
+
+Built an app with AI and now you're not sure how it works, how to safely change it, or whether it's ready for customers? I can help you make sense of an existing codebase after a long stretch of vibe coding. We'll look at the parts that matter most, identify risks and rough edges, and work toward software you can maintain with confidence.
+
+Depending on what your application needs, that might mean documenting how it works, improving tests and verification, untangling code, reviewing deployment and configuration, or fixing issues that keep getting in the way. We can start with the app you have and decide together what to tackle first.
 
 ### Make existing workflows more reliable
 
