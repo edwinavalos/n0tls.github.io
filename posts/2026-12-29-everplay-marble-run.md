@@ -60,3 +60,11 @@ All in all, it took a few hours spread over a few days. I ended up with 18 disti
 ![EverPlay expansion parts](/images/everplay-parts.png)
 
 I’ll need to print these all out, slowly but surely, before I upload them to MakerWorld and other model sites. Over the last few years, it’s brought me a lot of joy to see people using models I’ve created or modified to fit their printers. It’s great to be able to help others with their 3D prints.
+
+## The models
+
+If you want to play around with these, here’s what I have so far. I’m still working my way through printing everything. I’d start with the connector on plate 1 to make sure it fits your tiles.
+
+- [Bambu Studio project for the A1 mini, all 19 plates (3MF, 17.6 MB)](/downloads/everplay/Marble_Run_Expansion.3mf)
+- [All 18 individual STL files (ZIP, 11.9 MB)](/downloads/everplay/EverPlay_STLs.zip)
+- [Illustrated assembly guide (PDF, 2.9 MB)](/downloads/everplay/Marble_Run_Guide.pdf)

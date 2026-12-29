@@ -250,6 +250,9 @@ def main():
         shutil.copytree("images", OUTPUT_DIR / "images", dirs_exist_ok=True)
         print("✓ Copied images/")
 
+    if Path("downloads").exists():
+        shutil.copytree("downloads", OUTPUT_DIR / "downloads", dirs_exist_ok=True)
+
     if Path("transcripts").exists():
         shutil.copytree("transcripts", OUTPUT_DIR / "transcripts", dirs_exist_ok=True)
         print("✓ Copied transcripts/")
