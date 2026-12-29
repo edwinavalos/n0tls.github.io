@@ -8,6 +8,13 @@
         <atom:link href="https://n0tls.com/feed.xml" rel="self" type="application/rss+xml"/>
         
     <item>
+        <title>DIY EverPlay Expansion Set</title>
+        <link>https://n0tls.com/2026-12-29-everplay-marble-run.html</link>
+        <guid>https://n0tls.com/2026-12-29-everplay-marble-run.html</guid>
+        <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+        <description>The Models Must Flow</description>
+    </item>
+    <item>
         <title>Things I've learned while designing Agent Factories</title>
         <link>https://n0tls.com/2026-12-05-agent-factories.html</link>
         <guid>https://n0tls.com/2026-12-05-agent-factories.html</guid>
@@ -69,13 +76,6 @@
         <guid>https://n0tls.com/2026-07-15-rubbish.html</guid>
         <pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate>
         <description>You get an orchestrator, you get an orchestrator, we all get one</description>
-    </item>
-    <item>
-        <title>Things I can automate now</title>
-        <link>https://n0tls.com/2026-05-24-things-i-can-do-now.html</link>
-        <guid>https://n0tls.com/2026-05-24-things-i-can-do-now.html</guid>
-        <pubDate>Sun, 24 May 2026 00:00:00 +0000</pubDate>
-        <description>The things that have become easier</description>
     </item>
     </channel>
 </rss>
